@@ -143,7 +143,7 @@ download_artifact_from_s3 () {
   fi
 }
 
-clone_private_repo soracom-harvest-backend 1191b9585160af84d5cabccdc7194496caf3bfbd
+clone_private_repo soracom-harvest-backend dc24d242d4901610add33376d2fbd1a2a3aa7e43
 clone_private_repo soracom-plot-panel a166c5f3da64896d6ac6a2ddc39b4551dbc5c9c3
 
 download_artifact_from_s3 soracom-dynamic-image-panel 2.1.0
