@@ -144,7 +144,7 @@ download_artifact_from_s3 () {
 }
 
 clone_private_repo soracom-harvest-backend 0fa53b920ea809b5f01d8551142238da6470dfc7
-clone_private_repo soracom-plot-panel 4a6d6cc9a9cd899b2520f804bad40d514222b5bf
+clone_private_repo soracom-plot-panel 4edae9df1f9a934e173be455f6ae0ca2e74938f2
 
 download_artifact_from_s3 soracom-dynamic-image-panel 2.1.0 ci-pin-dependabot-cicd-sensor
 download_artifact_from_s3 soracom-image-panel 2.0.1 ci-pin-dependabot-cicd-sensor
