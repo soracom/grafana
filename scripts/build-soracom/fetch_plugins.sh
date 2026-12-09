@@ -143,12 +143,12 @@ download_artifact_from_s3 () {
   fi
 }
 
-clone_private_repo soracom-harvest-backend 0fa53b920ea809b5f01d8551142238da6470dfc7
-clone_private_repo soracom-plot-panel 61e2e7a35cab8e1776a074ae1f313ff3a68d9cdc
+clone_private_repo soracom-harvest-backend 7e384ba53f7990f06b167be05fad6f412bd557d3
+clone_private_repo soracom-plot-panel 4857829bb20e6baac9878297a7dcbc72a09804fb
 
-download_artifact_from_s3 soracom-dynamic-image-panel 2.1.0 ci-pin-dependabot-cicd-sensor
-download_artifact_from_s3 soracom-image-panel 2.0.1 ci-pin-dependabot-cicd-sensor
-download_artifact_from_s3 soracom-map-panel 2.1.1 ci-pin-dependabot-cicd-sensor
+download_artifact_from_s3 soracom-dynamic-image-panel 2.1.0
+download_artifact_from_s3 soracom-image-panel 2.0.2
+download_artifact_from_s3 soracom-map-panel 2.1.1
 
 #Add any pre-built plugins to the dir
 cp -R ../pre-built-plugins/* .
