@@ -143,12 +143,12 @@ download_artifact_from_s3 () {
   fi
 }
 
-clone_private_repo soracom-harvest-backend 1191b9585160af84d5cabccdc7194496caf3bfbd
-clone_private_repo soracom-plot-panel a166c5f3da64896d6ac6a2ddc39b4551dbc5c9c3
+clone_private_repo soracom-harvest-backend 5f2edd2014aff4e352e6152b2388aab8428d6081
+clone_private_repo soracom-plot-panel 4857829bb20e6baac9878297a7dcbc72a09804fb
 
 download_artifact_from_s3 soracom-dynamic-image-panel 2.1.0
-download_artifact_from_s3 soracom-image-panel 2.0.1
-download_artifact_from_s3 soracom-map-panel 2.1.0
+download_artifact_from_s3 soracom-image-panel 2.0.2
+download_artifact_from_s3 soracom-map-panel 2.1.1
 
 #Add any pre-built plugins to the dir
 cp -R ../pre-built-plugins/* .
